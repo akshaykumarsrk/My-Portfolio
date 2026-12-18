@@ -49,7 +49,7 @@ const Hero = () => {
             </motion.p>
 
             <motion.a
-  href="https://drive.google.com/drive/u/0/folders/1W3IEWRNZ738mgrnLt3Zp9lcpRg3caEFv" 
+  href="https://drive.google.com/file/d/1S8rtHhILxceFXR_X6p5zuWboeCW3Zclk/view?usp=sharing" 
   download
   target="_blank"  // This makes the link open in a new tab
   variants={container(0.4)}  
